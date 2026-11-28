@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Abhisek Kumar</h1>
 <p align="center">
-  Software Engineer | Full-Stack Developer | MERN Stack | Backend & Problem Solving<br/>
+  Data Science | Data Analytics | Research | Software Engineering<br/>
   🇮🇳 India
 </p>
 
@@ -13,15 +13,16 @@
 
 ## 🧑‍💻 Professional Summary
 
+**Data Science & Analytics with Visualization and ML.**
 Software Developer with experience in full-stack web development using the **MERN stack**.  
-Focused on building **scalable, user-centric web applications and RESTful APIs**, with a strong problem-solving mindset and hands-on project experience following **SDLC practices**.
+Focused on building **scalable, user-centric web applications and RESTful APIs**, with a strong problem-solving mindset and hands-on project experience following **SDLC practices, Database and Stats.**.
 
 ---
 
 ### 🧑‍💻 About Me
-- Passionate full-stack developer with strong foundations in **DSA and system thinking**
+- Passionate Analyst & Researcher with strong foundations in **Statistics, Visualization and ML**
 - Experienced in building **scalable MERN applications**
-- Interested in **backend architecture, APIs, and AI-driven systems**
+- Interested in **Data science, Database & Analytics**
 - Consistently improving through hands-on projects and problem solving
 
 ---
@@ -33,10 +34,34 @@ Focused on building **scalable, user-centric web applications and RESTful APIs**
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/> 
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/> 
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/> 
-  <img src="https://img.shields.io/badge/MERN-black?style=for-the-badge&logo=react&logoColor=white"/> 
+  <!-- <img src="https://img.shields.io/badge/MERN-black?style=for-the-badge&logo=react&logoColor=white"/>  -->
+
+  <!-- Data Wrangling & Scientific Computing -->
+  <img src="https://shields.io" alt="NumPy" />
+  <img src="https://shields.io" alt="Pandas" />
+  <img src="https://shields.io" alt="SciPy" />
+
+  <!-- Machine Learning & Apps -->
+  <img src="https://shields.io" alt="Scikit-Learn" />
+  <img src="https://shields.io" alt="Streamlit" />
+  <img src="https://shields.io" alt="Jupyter" />
+
+  <!-- Data Visualization -->
+  <img src="https://shields.io" alt="Matplotlib" />
+  <img src="https://shields.io" alt="Seaborn" />
+
+  <!-- Analytics, Reporting & Research -->
+  <img src="https://shields.io" alt="Excel" />
+  <img src="https://shields.io" alt="PowerPoint" />
+  <img src="https://shields.io" alt="Statistics" />
+  <img src="https://shields.io" alt="Research Methodology" />
 </p>
 
 **Concepts**
+- Statistics
+- Regression
+- Visualization
+- Research & Analysis
 - Software Engineering
 - MVC Architecture
 - RESTful APIs
@@ -62,6 +87,19 @@ Focused on building **scalable, user-centric web applications and RESTful APIs**
 ---
 
 ## 📌 Featured Projects
+
+
+###🔹 Global & Indian Passenger Vehicle Market Analytics
+
+An end-to-end data analytics and research project evaluating global automotive production dynamics, powertrain transitions, and Electric Vehicle (EV) adoption trends in India using Python, SQL, and Excel.
+
+**Highlights:**
+• Analyzed 12,000+ IEA & OICA records across global production (2019–2026) and Indian EV adoption (2010–2023)
+• Uncovered ~46% production growth in India (Q1 2022–Q1 2026) and a surge in pure BEVs from ~3,100 to 82,000+ units
+• Built reproducible ETL pipelines combining Excel cleansing, SQLite querying, Pandas/NumPy wrangling, and Matplotlib/Seaborn visualizations
+• 🔗 GitHub: https://github.com/AbhisekWebDev/passenger-vehicle-analytics
+
+---
 
 ### 🔹 AIM – AI Medical Diagnosis System
 A MERN-based application where users input symptoms and the system predicts possible diseases using AI logic.
