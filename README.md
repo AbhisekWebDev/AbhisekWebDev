@@ -37,8 +37,8 @@ Focused on building **scalable, user-centric web applications and RESTful APIs**
   <img src="https://img.shields.io/badge/MERN-black?style=for-the-badge&logo=react&logoColor=white"/> 
 
   <!-- Data Wrangling & Scientific Computing -->
-  <img src="https://shields.io" alt="NumPy" />
-  <img src="https://shields.io" alt="Pandas" />
+  <img src="https://img.shields.io" alt="NumPy" />
+  <img src="https://img.shields.io" alt="Pandas" />
   <img src="https://shields.io" alt="SciPy" />
 
   <!-- Machine Learning & Apps -->
@@ -88,8 +88,7 @@ Focused on building **scalable, user-centric web applications and RESTful APIs**
 
 ## 📌 Featured Projects
 
-
-###🔹 **Global & Indian Passenger Vehicle Market Analytics**
+🔹 **Global & Indian Passenger Vehicle Market Analytics**
 
 An end-to-end data analytics and research project evaluating global automotive production dynamics, powertrain transitions, and Electric Vehicle (EV) adoption trends in India using Python, SQL, and Excel.
 
