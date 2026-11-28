@@ -28,14 +28,16 @@ Focused on building **scalable, user-centric web applications and RESTful APIs**
 ---
 
 ### 🛠️ Tech Stack
-<p align="center"> 
-  <!-- <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/> 
+<!-- <p align="center"> 
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/> 
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> 
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/> 
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/> 
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/> 
-  <img src="https://img.shields.io/badge/MERN-black?style=for-the-badge&logo=react&logoColor=white"/>  -->
+  <img src="https://img.shields.io/badge/MERN-black?style=for-the-badge&logo=react&logoColor=white"/>
+</p>  -->
 
+<p align="center"> 
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/> 
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> 
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/> 
@@ -62,8 +64,8 @@ Focused on building **scalable, user-centric web applications and RESTful APIs**
   <img src="https://shields.io" alt="PowerPoint" />
   <img src="https://shields.io" alt="Statistics" />
   <img src="https://shields.io" alt="Research Methodology" />
-  
 </p>
+
 
 **Concepts**
 - Statistics
